@@ -15,7 +15,7 @@
 ## Task 2.7: In the above table draw the selection path showing the concepts .Draw the four conceptual models below.
 ###  Concept 1:
 ![7](https://user-images.githubusercontent.com/42475717/45267443-476c4b00-b421-11e8-9ce7-11cc6a906db5.PNG)
-                                                                   Fig.1.1 Plotter drawing robot 
+          Fig.1.1 Plotter drawing robot 
 
  ###  Concept 2:
 ![8](https://user-images.githubusercontent.com/42475717/45267444-4804e180-b421-11e8-88d2-e45fc518618c.PNG)
